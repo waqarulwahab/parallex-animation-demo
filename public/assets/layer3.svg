@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d1b4e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4a2c6f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6b4694;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#grad3)"/>
+                <polygon points="0,1080 400,400 800,1080" fill="rgba(0,0,0,0.3)"/>
+                <polygon points="600,1080 1000,300 1400,1080" fill="rgba(0,0,0,0.4)"/>
+                <polygon points="1200,1080 1600,500 1920,1080" fill="rgba(0,0,0,0.35)"/>
+  <text x="50%" y="50%" font-family="Arial, sans-serif" font-size="48" fill="rgba(255,255,255,0.3)" text-anchor="middle" dominant-baseline="middle">
+    Layer 3 Placeholder
+  </text>
+  <text x="50%" y="55%" font-family="Arial, sans-serif" font-size="24" fill="rgba(255,255,255,0.2)" text-anchor="middle" dominant-baseline="middle">
+    Replace with your image: /assets/layer3.jpg
+  </text>
+</svg>
