@@ -104,7 +104,6 @@ const ParallaxScene: React.FC = () => {
             key={layer.id}
             {...layer}
             mouseX={normalizedPosition.x}
-            mouseY={normalizedPosition.y}
           />
         ))}
       </div>
